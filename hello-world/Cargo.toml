@@ -1,0 +1,9 @@
+[package]
+name = "macro_tutorial"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hello-world-macro = { path = "../hello-world-macro" }
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = { version = "1.0", features = ["default"] }
